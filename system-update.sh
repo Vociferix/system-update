@@ -49,8 +49,8 @@ if prompt "Perform for paru updates?"; then
     paru -Syu || exit
 fi
 
-if prompt "Perform for serena updates?"; then
-    uv tool upgrade serena-agent || exit
+if prompt "Perform for skills updates?"; then
+    npx skills update -g
 fi
 
 if prompt "Perform rustup updates?"; then
